@@ -2,8 +2,8 @@
   "ver": "0.1",
   "info": {
     "id": "",
-    "name": "",
-    "description": "",
+    "name": "Sunset Tunnel",
+    "description": "This shader shows some neon type vibe, wanted to create green matrix hacker vibe got made this instead",
     "tags": []
   },
   "renderpass": [
